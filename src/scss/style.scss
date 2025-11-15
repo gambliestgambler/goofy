@@ -1,0 +1,20 @@
+@use "default";
+@use "fonts";
+@use 'mixin' as MIX;
+@use "colors" as COLORS;
+html {
+  scroll-behavior: smooth;
+body {
+  font-family: "IBM";
+  background-color: #162831;
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+}
+}
+
+
+.btn{
+    @include MIX.btn(COLORS.$white, COLORS.$main);
+}

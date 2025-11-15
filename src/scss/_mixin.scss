@@ -1,0 +1,9 @@
+@use "colors" as COLORS;
+
+@mixin btn($textColor, $bgColor) {
+    border-radius: 8 px;
+    padding: 10px 20px;
+    background-color: $bgColor;
+    color: $textColor;
+    text-transform: uppercase;
+}
