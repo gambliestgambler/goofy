@@ -37,11 +37,31 @@ html {
 }
 html body {
   font-family: "IBM";
-  background-color: #162831;
+  background-color: #fff;
 }
 html body .container {
   max-width: 1200px;
   margin: 0 auto;
+}
+html body h1 {
+  font-size: 56px;
+}
+html body h2 {
+  font-size: 40px;
+}
+html body h3 {
+  font-size: 24px;
+}
+html body h4 {
+  font-size: 20px;
+}
+html body h5 {
+  font-size: 16px;
+}
+html body .flex-between {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .btn {
@@ -50,6 +70,43 @@ html body .container {
   background-color: #db491c;
   color: #fff;
   text-transform: uppercase;
+}
+
+header {
+  position: sticky;
+  top: 0;
+  background-color: #fff;
+  z-index: 100;
+  padding: 28px 0;
+}
+header a {
+  color: #202020;
+  transition: 300ms;
+  text-transform: uppercase;
+}
+header a:hover {
+  color: #db491c;
+}
+header .logo {
+  display: flex;
+  align-items: baseline;
+}
+header .logo .circle {
+  width: 8px;
+  height: 8px;
+  background-color: #db491c;
+  border-radius: 50%;
+}
+header .nav-links {
+  display: flex;
+  gap: 40px;
+  padding-right: 24px;
+  border-right: 1px solid #202020;
+}
+header .nav-icons {
+  display: flex;
+  gap: 24px;
+  padding-left: 24px;
 }
 
 /*# sourceMappingURL=style.css.map */

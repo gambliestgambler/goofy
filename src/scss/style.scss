@@ -6,10 +6,30 @@ html {
   scroll-behavior: smooth;
 body {
   font-family: "IBM";
-  background-color: #162831;
+  background-color: COLORS.$white;
 .container {
   max-width: 1200px;
   margin: 0 auto;
+}
+h1{
+  font-size: 56px;
+}
+h2{
+  font-size: 40px;
+}
+h3{
+  font-size: 24px;
+}
+h4{
+  font-size: 20px;
+}
+h5{
+  font-size: 16px;
+}
+.flex-between{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 }
 }
@@ -17,4 +37,46 @@ body {
 
 .btn{
     @include MIX.btn(COLORS.$white, COLORS.$main);
+}
+
+
+
+header{
+  // для вверха //
+  position: sticky;
+  top: 0;
+  background-color: COLORS.$white;
+  z-index: 100;
+  padding: 28px 0;
+  a{
+    color: COLORS.$black;
+    transition: 300ms;
+    text-transform: uppercase;
+    &:hover{
+      color: COLORS.$main;
+    }
+  }
+  .logo{
+    display: flex;
+    align-items: baseline;
+    .circle{
+      width: 8px;
+      height: 8px;
+      background-color: COLORS.$main;
+      border-radius: 50%;
+
+    }
+  
+  }
+  .nav-links{
+    display: flex;
+    gap: 40px;
+    padding-right: 24px;
+    border-right: 1px solid COLORS.$black;
+  }
+  .nav-icons{
+    display: flex;
+    gap: 24px;
+    padding-left: 24px;
+  }
 }
