@@ -58,7 +58,7 @@ html body h4 {
 html body h5 {
   font-size: 16px;
 }
-html body .flex-between {
+html body .flex-between, html body .banner .container, .banner html body .container {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -67,8 +67,15 @@ html body .flex-between {
 .btn {
   border-radius: 8 px;
   padding: 10px 20px;
-  background-color: #db491c;
+  background-color: #E3B23C;
   color: #fff;
+  text-transform: uppercase;
+}
+.btn-light {
+  border-radius: 8 px;
+  padding: 10px 20px;
+  background-color: #fff;
+  color: #202020;
   text-transform: uppercase;
 }
 
@@ -85,7 +92,7 @@ header a {
   text-transform: uppercase;
 }
 header a:hover {
-  color: #db491c;
+  color: #E3B23C;
 }
 header .logo {
   display: flex;
@@ -94,7 +101,7 @@ header .logo {
 header .logo .circle {
   width: 8px;
   height: 8px;
-  background-color: #db491c;
+  background-color: #E3B23C;
   border-radius: 50%;
 }
 header .nav-links {
@@ -107,6 +114,67 @@ header .nav-icons {
   display: flex;
   gap: 24px;
   padding-left: 24px;
+}
+
+.banner {
+  background-color: #E3B23C;
+}
+.banner .container .title, .banner .container .cover {
+  width: 46%;
+}
+.banner .container .title .cover, .banner .container .cover .cover {
+  aspect-ratio: 1/1;
+  height: 100%;
+}
+.banner .container .title img, .banner .container .cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+h1 {
+  color: #fff;
+  margin-bottom: 24px;
+  text-transform: uppercase;
+  font-style: italic;
+}
+
+.categories {
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.categories.container {
+  margin: 60px auto;
+}
+.categories .card {
+  position: relative;
+  width: 32%;
+  aspect-ratio: 1/1;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: 100ms;
+}
+.categories .card.big {
+  width: 66%;
+  aspect-ratio: 2.01/1;
+}
+.categories .card img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.categories .card:hover img {
+  filter: brightness(50%);
+}
+.categories .card:hover {
+  cursor: pointer;
 }
 
 /*# sourceMappingURL=style.css.map */
