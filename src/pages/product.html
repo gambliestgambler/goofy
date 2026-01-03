@@ -58,28 +58,69 @@
       </div>
     </header>
     <main>
-        <section class="route">
-            <h2 class="title">Pink Dress</h2>
-            <div class="links">
-                <a href="#">Main</a>
-                <a href="#">Shop</a>
-                <a href="#">Women</a>
-                <a href="#">Pink Dress</a>
+      <section class="route">
+        <h2 class="title">Pink Dress</h2>
+        <div class="links">
+          <a href="#">Main</a>
+          <a href="#">Shop</a>
+          <a href="#">Women</a>
+          <a href="#">Pink Dress</a>
+        </div>
+      </section>
+      <section class="product-info container flex-between">
+        <div class="images">
+          <div class="main-image">
+            <img src="../img/bag.jpg" alt="" />
+          </div>
+          <div class="gallery flex-between">
+            <img src="../img/bag.jpg" alt="" />
+            <img src="../img/bag.jpg" alt="" />
+            <img src="../img/bag.jpg" alt="" />
+          </div>
+        </div>
+        <div class="info">
+          <div class="flex-between">
+            <h2 class="name">Pink dress</h2>
+            <h2 class="price">120.000$</h2>
+          </div>
+          <p class="description">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed, magni
+            nesciunt enim exercitationem sapiente quas aliquid earum nemo
+            mollitia nobis modi distinctio commodi, culpa autem nisi suscipit
+            veniam similique nam.
+          </p>
+          <div class="settings flex-between">
+            <div class="sizes">
+              <h3>Size:</h3>
+              <input type="button" value="S" class="btn-size" />
+              <input type="button" value="M" class="btn-size active" />
+              <input type="button" value="L" class="btn-size" />
+              <input type="button" value="XL" class="btn-size" />
             </div>
-        </section>
-        <section class="product-info container">
-            <div class="images">
-                <div class="main-image">
-                    <img src="../img/bag.jpg" alt="">
-                </div>
-                <div class="gallery">
-                    <img src="../img/bag.jpg" alt="">
-                    <img src="../img/bag.jpg" alt="">
-                    <img src="../img/bag.jpg" alt="">
-                </div>
+            <div class="colors">
+              <h3>Colors:</h3>
+              <div class="color yellow"></div>
+              <div class="color red"></div>
+              <div class="color black"></div>
+              <div class="color pink"></div>
             </div>
-            <div class="info"></div>
-        </section>
+          </div>
+          <div class="card">
+            <div class="counter-container">
+              <h3>Quantity:</h3>
+              <div class="counter">
+                <input type="button" value="-" class="change minus" />
+                <p class="count">1</p>
+                <input type="button" value="+" class="change plus" />
+              </div>
+            </div>
+            <div class="actions">
+              <input type="button" value="♥ " class="like" />
+              <input type="button" value="Add to cart" class="btn" />
+            </div>
+          </div>
+        </div>
+      </section>
       <section class="products container">
         <h3>Related products</h3>
         <div class="cards flex-between">
@@ -92,7 +133,9 @@
               <img src="../img/sneakers.avif" alt="" />
             </div>
             <div class="content"></div>
-            <p class="name">Super nike pro niggers for basketballs player(nigger player)</p>
+            <p class="name">
+              Super nike pro niggers for basketballs player(nigger player)
+            </p>
             <div class="price"></div>
             <span class="final-price">$50.00 - </span>
             <span class="sale-price">$65.00</span>

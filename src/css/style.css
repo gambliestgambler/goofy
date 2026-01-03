@@ -277,17 +277,35 @@ h1 {
   text-transform: uppercase;
 }
 
+.product-info.container {
+  margin: 60px auto;
+}
 .product-info .images {
   width: 48%;
 }
 .product-info .images .main-image {
   aspect-ratio: 3/4;
   background-color: #e4e4e4;
+  margin-bottom: 20px;
 }
-.product-info .images .main-image img {
+.product-info .images img {
   width: 100%;
   height: 100%;
   object-fit: contain;
+}
+.product-info .images .gallery img {
+  width: 30%;
+  aspect-ratio: 1/1;
+  object-fit: cover;
+}
+.product-info .info {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+.product-info .info .price {
+  color: #E3B23C;
 }
 
 /*# sourceMappingURL=style.css.map */
